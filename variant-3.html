@@ -1,0 +1,230 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mehedy Hasan — Web Developer & Cyber Security Expert</title>
+<meta name="description" content="Mehedy Hasan builds, fixes and secures WordPress and Shopify websites: malware removal, hardening, speed, Elementor, WooCommerce, Linux VPS and AI chatbots. Founder of SkyTeam CyberSecurity.">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{background:#050807;color:#d7ffe0;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;line-height:1.65;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background:repeating-linear-gradient(0deg,rgba(0,255,140,.025) 0 1px,transparent 1px 3px),radial-gradient(700px 420px at 85% -5%,rgba(0,255,140,.13),transparent 60%),radial-gradient(600px 500px at -10% 55%,rgba(0,200,255,.09),transparent 60%)}
+img{max-width:100%;display:block}a{color:inherit;text-decoration:none}
+.wrap{width:min(1200px,92%);margin:auto;position:relative;z-index:1}
+.rv{opacity:.25;transform:translateY(14px);transition:.7s}.rv.in{opacity:1;transform:none}
+.g{color:#2dff8f}.c{color:#39d5ff}.y{color:#ffe45e}.mut{color:#7fa88c}
+header{position:sticky;top:0;z-index:50;background:rgba(5,8,7,.88);backdrop-filter:blur(10px);border-bottom:1px solid #123524}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px 0}
+.logo{font-weight:800;font-size:17px}.logo span{color:#2dff8f}
+.links{display:flex;gap:24px;font-size:13.5px;color:#7fa88c}.links a:hover{color:#2dff8f}
+.cta{border:1px solid #2dff8f;color:#2dff8f;padding:9px 18px;font-weight:800;font-size:13.5px;white-space:nowrap;transition:.25s}
+.cta:hover{background:#2dff8f;color:#04120a;box-shadow:0 0 26px rgba(45,255,143,.45)}
+.hero{padding:56px 0 16px;display:grid;grid-template-columns:1.12fr .88fr;gap:44px;align-items:center}
+.term{border:1px solid #1d4d33;border-radius:14px;background:rgba(8,16,12,.92);box-shadow:0 30px 80px rgba(0,0,0,.6),0 0 0 1px rgba(45,255,143,.06);overflow:hidden}
+.term-bar{display:flex;align-items:center;gap:8px;padding:12px 16px;border-bottom:1px solid #123524;background:#0a1410;font-size:12.5px;color:#7fa88c}
+.dot{width:12px;height:12px;border-radius:50%}.r{background:#ff5f57}.o{background:#febc2e}.gr{background:#28c840}
+.term-body{padding:26px 26px 30px}
+.prompt{color:#2dff8f}.prompt b{color:#39d5ff;font-weight:600}
+h1{font-size:clamp(34px,4.8vw,58px);line-height:1.12;letter-spacing:-1px;margin:18px 0;color:#f2fff6}
+h1 .hl{color:#2dff8f;text-shadow:0 0 22px rgba(45,255,143,.55)}
+.cursor{display:inline-block;width:11px;height:1.05em;background:#2dff8f;vertical-align:-.16em;animation:blink 1.05s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.lead{color:#a9cbb4;font-size:15.5px;max-width:580px}
+.out{margin-top:20px;font-size:14px;color:#7fa88c}
+.out div{overflow-wrap:anywhere}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn{padding:13px 24px;font-weight:800;font-size:14px;border:1px solid #2dff8f;transition:.25s}
+.btn.solid{background:#2dff8f;color:#04120a}.btn.ghost{color:#2dff8f}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(45,255,143,.3)}
+.portrait{position:relative;justify-self:center;width:min(400px,88vw)}
+.portrait .frame{border:1px solid #1d4d33;border-radius:14px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.portrait img{width:100%;aspect-ratio:4/5;object-fit:cover;filter:saturate(.92) contrast(1.05)}
+.scan{position:absolute;left:0;right:0;height:70px;top:0;background:linear-gradient(180deg,transparent,rgba(45,255,143,.20),transparent);animation:scan 4.5s ease-in-out infinite;pointer-events:none;border-radius:14px}
+@keyframes scan{0%,100%{transform:translateY(0)}50%{transform:translateY(calc(min(500px,110vw) - 90px))}}
+.chip{position:absolute;background:rgba(8,16,12,.94);border:1px solid #1d4d33;border-radius:10px;padding:10px 14px;font-size:12.5px;box-shadow:0 16px 36px rgba(0,0,0,.5)}
+.chip b{display:block;color:#f2fff6;font-size:13.5px}
+.chip.a{left:-12px;bottom:52px}.chip.b{right:-8px;top:56px}
+section{padding:72px 0 8px}
+.cmd{font-size:15px}.cmd .prompt{font-weight:700}
+h2{font-size:clamp(28px,4.2vw,46px);letter-spacing:-.5px;color:#f2fff6;margin:10px 0 12px}
+.sub{color:#7fa88c;max-width:660px;font-size:15px}
+.svc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:34px}
+.svc{border:1px solid #123524;border-radius:12px;padding:22px;background:rgba(8,16,12,.75);transition:.3s}
+.svc:hover{border-color:#2dff8f;transform:translateY(-4px);box-shadow:0 14px 34px rgba(0,0,0,.45)}
+.svc .no{color:#39d5ff;font-size:12.5px}.svc .no::before{content:"["}.svc .no::after{content:"]"}
+.svc h3{font-size:17px;margin:12px 0 8px;color:#f2fff6;line-height:1.3}.svc p{color:#7fa88c;font-size:13.5px}
+.work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}
+.item{border:1px solid #123524;border-radius:12px;overflow:hidden;background:rgba(8,16,12,.8);transition:.3s}
+.item:hover{border-color:#39d5ff;transform:translateY(-5px)}
+.item .ph{overflow:hidden;position:relative}.item img{width:100%;aspect-ratio:3/2;object-fit:cover;transition:.5s}
+.item:hover img{transform:scale(1.05)}
+.item .bd{padding:18px}
+.badge{display:inline-block;font-size:10.5px;letter-spacing:1.5px;text-transform:uppercase;color:#04120a;background:#ffe45e;font-weight:800;padding:4px 10px;border-radius:4px}
+.item h3{margin:12px 0 6px;font-size:16.5px;color:#f2fff6}.item p{color:#7fa88c;font-size:13.5px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:34px}
+.step{border:1px dashed #1d4d33;border-radius:12px;padding:20px}
+.step b{color:#ffe45e;font-size:12.5px;text-transform:uppercase;letter-spacing:1px}
+.step h3{margin:8px 0 6px;color:#f2fff6;font-size:16.5px}.step p{color:#7fa88c;font-size:13.5px}
+.plat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:34px}
+.plat{border:1px solid #123524;border-radius:12px;padding:20px;display:flex;justify-content:space-between;align-items:center;gap:12px;background:rgba(8,16,12,.75);transition:.25s}
+.plat:hover{border-color:#2dff8f;transform:translateY(-3px)}
+.plat b{color:#f2fff6}.plat span{display:block;color:#7fa88c;font-size:12.5px}
+.plat .arr{color:#2dff8f;font-size:20px}
+.big{margin:80px 0 64px;border:1px solid #1d4d33;border-radius:16px;padding:clamp(30px,5vw,56px);text-align:center;background:radial-gradient(560px 260px at 50% 0%,rgba(45,255,143,.14),transparent),rgba(8,16,12,.9)}
+.big h2{margin-top:8px}.big .sub{margin:auto}.big .btns{justify-content:center}
+footer{border-top:1px solid #123524;padding:24px 0 38px;color:#7fa88c;font-size:13px;position:relative;z-index:1}
+.foot{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+@media(max-width:980px){.hero{grid-template-columns:1fr}.svc-grid{grid-template-columns:repeat(2,1fr)}.work-grid,.plat-grid{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:repeat(2,1fr)}.links{display:none}}
+@media(max-width:600px){.svc-grid,.work-grid,.plat-grid,.steps{grid-template-columns:1fr}.chip.a{left:2px}.chip.b{right:2px}section{padding:52px 0 4px}.term-body{padding:20px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style></head><body>
+<header><div class="wrap nav">
+<a class="logo" href="#">jack<span>@</span>skyteam:~$</a>
+<nav class="links"><a href="#services">Services</a><a href="#work">Work</a><a href="#process">Process</a><a href="#platforms">Hire</a></nav>
+<a class="cta" href="#contact">$ start_project</a>
+</div></header>
+<main><div class="wrap">
+<div class="hero">
+<div class="term">
+<div class="term-bar"><span class="dot r"></span><span class="dot o"></span><span class="dot gr"></span><span style="margin-left:8px">mehedy@skyteam: ~/portfolio</span></div>
+<div class="term-body">
+<p class="prompt"><b>jack@skyteam</b>:~$ whoami</p>
+<h1>Mehedy Hasan<br><span class="hl">Web Developer &amp;<br>Cyber Security Expert</span> <span class="cursor"></span></h1>
+<p class="lead">I build, fix and secure WordPress &amp; Shopify websites — malware removal, hardening, speed, Elementor, WooCommerce, Linux VPS and AI chatbots. Founder of SkyTeam CyberSecurity. Authorised bug bounty only.</p>
+<div class="out">
+<div><span class="g">[+]</span> status: available for freelance work</div>
+<div><span class="g">[+]</span> stack: WordPress · Shopify · PHP · Linux · AI</div>
+<div><span class="c">[*]</span> hackerone: jack-bug · bugcrowd: jack_bug</div>
+</div>
+<div class="btns"><a class="btn solid" href="#platforms">Hire Me →</a><a class="btn ghost" href="#work">View Work</a></div>
+</div></div>
+<div class="portrait"><div class="frame"><img src="images/profile.jpg" alt="Mehedy Hasan portrait"></div><div class="scan"></div>
+<div class="chip a"><span class="g">●</span> malware_removal<b>Hacked site? Cleaned &amp; hardened</b></div>
+<div class="chip b"><span class="c">●</span> ai_chatbot<b>Support + leads, 24/7</b></div></div>
+</div>
+
+<section id="services"><p class="cmd"><span class="prompt">jack@skyteam</span>:~$ cat services.txt</p>
+<h2>Build. Secure. Automate.</h2>
+<p class="sub">Most freelancers build your site and leave. I build it, lock it down, speed it up — then add AI so enquiries never wait.</p>
+<div class="svc-grid"><article class="svc rv"><span class="no">01</span><h3>Malware Removal & Hacked Site Cleanup</h3><p>Japanese SEO spam, redirects, blacklist warnings — I find the entry point, clean infected files and database, then harden so it doesn't come back. Written summary of everything found and fixed.</p></article><article class="svc rv"><span class="no">02</span><h3>WordPress & Elementor</h3><p>Builds, landing pages, error fixes and custom PHP features.</p></article><article class="svc rv"><span class="no">03</span><h3>Shopify & WooCommerce</h3><p>Store setup, theme customisation and bug fixes that don't break checkout.</p></article><article class="svc rv"><span class="no">04</span><h3>Speed & Core Web Vitals</h3><p>LCP, CLS and mobile performance — measured before and after.</p></article><article class="svc rv"><span class="no">05</span><h3>Security Hardening & Care</h3><p>Updates, 2FA, admin access, permissions and monitoring.</p></article><article class="svc rv"><span class="no">06</span><h3>AI Chatbots & Automation</h3><p>Chatbots trained on your real business info for website, Messenger and WhatsApp — plus lead-generation and customer-support automation with human handover.</p></article><article class="svc rv"><span class="no">07</span><h3>Linux VPS</h3><p>Server setup, security and troubleshooting.</p></article><article class="svc rv"><span class="no">08</span><h3>Authorised Bug Bounty</h3><p>Testing only on in-scope programmes — HackerOne jack-bug, Bugcrowd jack_bug.</p></article></div></section>
+
+<section id="work"><p class="cmd"><span class="prompt">jack@skyteam</span>:~$ ls demo-work</p>
+<h2>Real interfaces. Honestly labelled.</h2>
+<p class="sub">Every item is <b>Demo / Sample Work</b> showing my workflow — not client projects, no invented results.</p>
+<div class="work-grid"><article class="item rv"><div class="ph"><img loading="lazy" src="images/gig-05-malware-removal-cover.jpg" alt="WordPress Malware Removal demo interface"></div><div class="bd"><span class="badge">Demo / Sample Work</span><h3>WordPress Malware Removal</h3><p>Scanning, cleaning infected files and hardening after cleanup.</p></div></article><article class="item rv"><div class="ph"><img loading="lazy" src="images/gig-blacklist-image-1-deceptive-warning.jpg" alt="Google Blacklist Recovery demo interface"></div><div class="bd"><span class="badge">Demo / Sample Work</span><h3>Google Blacklist Recovery</h3><p>Cleaning a hacked site and preparing the Safe Browsing review.</p></div></article><article class="item rv"><div class="ph"><img loading="lazy" src="images/gig-wp-hardening-image-2.jpg" alt="Security Hardening Checklist demo interface"></div><div class="bd"><span class="badge">Demo / Sample Work</span><h3>Security Hardening Checklist</h3><p>Updates, 2FA, admin access, permissions and monitoring.</p></div></article><article class="item rv"><div class="ph"><img loading="lazy" src="images/gig-speed-image-2.jpg" alt="Speed & Core Web Vitals demo interface"></div><div class="bd"><span class="badge">Demo / Sample Work</span><h3>Speed & Core Web Vitals</h3><p>Before/after performance workflow for WordPress and Elementor.</p></div></article><article class="item rv"><div class="ph"><img loading="lazy" src="images/gig-shopify-design-image-1.jpg" alt="Shopify Store Setup & Fixes demo interface"></div><div class="bd"><span class="badge">Demo / Sample Work</span><h3>Shopify Store Setup & Fixes</h3><p>Store design, customisation and bug-fix workflow.</p></div></article><article class="item rv"><div class="ph"><img loading="lazy" src="images/gig-ai-chatbot-cover.jpg" alt="AI Chatbot for Support demo interface"></div><div class="bd"><span class="badge">Demo / Sample Work</span><h3>AI Chatbot for Support</h3><p>Chatbot answering from real business information, with handover.</p></div></article><article class="item rv"><div class="ph"><img loading="lazy" src="images/gig-landing-elementor-image-1.jpg" alt="Elementor Landing Page demo interface"></div><div class="bd"><span class="badge">Demo / Sample Work</span><h3>Elementor Landing Page</h3><p>Conversion-focused landing page build workflow.</p></div></article><article class="item rv"><div class="ph"><img loading="lazy" src="images/gig-linux-cover.jpg" alt="Linux VPS Setup & Security demo interface"></div><div class="bd"><span class="badge">Demo / Sample Work</span><h3>Linux VPS Setup & Security</h3><p>Server setup, hardening and troubleshooting workflow.</p></div></article></div></section>
+
+<section id="process"><p class="cmd"><span class="prompt">jack@skyteam</span>:~$ run process.sh</p>
+<h2>No surprises. Just a clear trail.</h2>
+<div class="steps"><div class="step rv"><b>Step 1</b><h3>Audit first</h3><p>Send your site link and the problem. I check and tell you honestly what I find.</p></div><div class="step rv"><b>Step 2</b><h3>Backup & fix</h3><p>Backup before changes, fix the root cause — not just the symptom.</p></div><div class="step rv"><b>Step 3</b><h3>Harden & test</h3><p>Security, speed and checkout tested end to end before handover.</p></div><div class="step rv"><b>Step 4</b><h3>Written summary</h3><p>What was done, what to watch, and practical next steps.</p></div></div></section>
+
+<section id="platforms"><p class="cmd"><span class="prompt">jack@skyteam</span>:~$ cat hire-me.txt</p>
+<h2>Pick your platform.</h2>
+<p class="sub">Same person, same work — order through whichever marketplace you trust.</p>
+<div class="plat-grid"><a class="plat rv" href="https://kwork.com/user/mehedy_developer" target="_blank" rel="noopener"><div><b>Kwork</b><span>20+ fixed-price services</span></div><span class="arr">↗</span></a><a class="plat rv" href="https://www.upwork.com/freelancers/~010c3a4e84cffdd40f" target="_blank" rel="noopener"><div><b>Upwork</b><span>$15/hr · Web Dev & Security</span></div><span class="arr">↗</span></a><a class="plat rv" href="https://www.guru.com/freelancers/md-mehedy-hasan-2" target="_blank" rel="noopener"><div><b>Guru</b><span>19 services · $15/hr</span></div><span class="arr">↗</span></a><a class="plat rv" href="https://www.linkedin.com/in/mehedy-hasan-developer" target="_blank" rel="noopener"><div><b>LinkedIn</b><span>DM me “AUDIT” for a free check</span></div><span class="arr">↗</span></a><a class="plat rv" href="https://www.behance.net/mehedyhjony" target="_blank" rel="noopener"><div><b>Behance</b><span>Service portfolio & moodboards</span></div><span class="arr">↗</span></a><a class="plat rv" href="https://www.youtube.com/@jack-root-bd" target="_blank" rel="noopener"><div><b>YouTube</b><span>@jack-root-bd · SkyTeam shorts</span></div><span class="arr">↗</span></a></div></section>
+
+<div class="big" id="contact"><p class="cmd"><span class="prompt">jack@skyteam</span>:~$ sudo fix-my-site</p>
+<h2>Site hacked, slow, or silent?</h2>
+<p class="sub">Message me on any platform above with your website link and what's wrong. I'll reply with an honest assessment before you spend anything.</p>
+<div class="btns"><a class="btn solid" href="https://kwork.com/user/mehedy_developer" target="_blank" rel="noopener">Order on Kwork →</a><a class="btn ghost" href="https://www.linkedin.com/in/mehedy-hasan-developer" target="_blank" rel="noopener">DM “AUDIT” on LinkedIn</a></div></div>
+</div></main>
+<style>
+.hirebook{--hb-bg:#07120c;--hb-line:#1d4d33;--hb-txt:#d7ffe0;--hb-mut:#7fa88c;--hb-acc:#2dff8f;--hb-acc2:#39d5ff;--hb-radius:10px;--hb-font:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;position:relative;z-index:1;padding:72px 0;font-family:var(--hb-font);color:var(--hb-txt)}
+.hirebook .hb-wrap{width:min(1220px,92%);margin:auto}
+.hirebook .hb-card{background:var(--hb-bg);border:1px solid var(--hb-line);border-radius:var(--hb-radius);padding:clamp(22px,4vw,44px);box-shadow:0 24px 60px rgba(0,0,0,.18)}
+.hirebook h2{font-size:clamp(30px,5vw,52px);line-height:1.08;margin:0 0 12px}
+.hirebook .hb-sub{color:var(--hb-mut);max-width:760px;margin:0 0 26px}
+.hirebook h3{font-size:20px;margin:28px 0 14px}
+.hirebook .hb-services{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px}
+.hirebook .hb-services li{border:1px solid var(--hb-line);border-radius:calc(var(--hb-radius)*.55);padding:11px 14px;font-size:15px}
+.hirebook .hb-services li::before{content:"✓ ";color:var(--hb-acc);font-weight:800}
+.hirebook .hb-hire{display:flex;flex-wrap:wrap;gap:12px;margin:8px 0 6px}
+.hirebook .hb-hire a{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;border-radius:999px;border:1px solid var(--hb-acc);color:var(--hb-txt);text-decoration:none;font-weight:800}
+.hirebook .hb-hire a:first-child{background:var(--hb-acc);color:#101408}
+.hirebook .hb-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.hirebook label{display:block;font-size:14px;font-weight:700;margin-bottom:7px}
+.hirebook input,.hirebook select,.hirebook textarea{width:100%;box-sizing:border-box;padding:13px 14px;border:1px solid var(--hb-line);border-radius:calc(var(--hb-radius)*.55);background:rgba(127,127,127,.08);color:var(--hb-txt);font:inherit}
+.hirebook select option{color:#111}
+.hirebook .hb-full{grid-column:1/-1}
+.hirebook textarea{min-height:128px;resize:vertical}
+.hirebook button{margin-top:18px;padding:14px 24px;border:0;border-radius:999px;background:var(--hb-acc);color:#101408;font:inherit;font-weight:900;cursor:pointer}
+.hirebook .hb-note{color:var(--hb-mut);margin-top:14px;font-size:14px}
+.hirebook .hb-note b{color:var(--hb-acc2)}
+@media(max-width:700px){.hirebook{padding:48px 0}.hirebook .hb-grid{grid-template-columns:1fr}.hirebook .hb-hire a{flex:1 1 42%}}
+</style>
+
+<section class="hirebook" id="hire-book" aria-labelledby="hire-book-title">
+<div class="hb-wrap"><div class="hb-card">
+<h2 id="hire-book-title">$ hire --book</h2>
+<p class="hb-sub">Choose a marketplace you trust, or book directly below. Tell me your website link and the problem — I will reply with an honest assessment before you spend anything.</p>
+<h3>Full services</h3>
+<ul class="hb-services">
+<li>WordPress Development</li>
+<li>Shopify Development & Fixes</li>
+<li>WooCommerce Store Setup & Fixes</li>
+<li>Malware Removal</li>
+<li>Japanese SEO Spam Removal</li>
+<li>Google Blacklist Recovery</li>
+<li>WordPress Errors & Elementor Fixes</li>
+<li>Speed & Core Web Vitals Optimisation</li>
+<li>Security Hardening & Maintenance</li>
+<li>Website Security Audit</li>
+<li>Linux VPS Setup & Security</li>
+<li>Custom PHP Web Applications</li>
+<li>AI Chatbots</li>
+<li>AI Automation & n8n Workflows</li>
+<li>AI Lead Generation</li>
+<li>AI Customer Support Automation</li>
+<li>Authorised Bug Bounty Testing</li>
+</ul>
+<h3>Hire me on</h3>
+<div class="hb-hire">
+<a href="https://kwork.com/user/mehedy_developer" target="_blank" rel="noopener">Hire on Kwork</a>
+<a href="https://www.upwork.com/freelancers/~010c3a4e84cffdd40f" target="_blank" rel="noopener">Hire on Upwork</a>
+<a href="https://www.guru.com/freelancers/md-mehedy-hasan-2" target="_blank" rel="noopener">Hire on Guru</a>
+<a href="https://www.linkedin.com/in/mehedy-hasan-developer" target="_blank" rel="noopener">Message on LinkedIn</a>
+</div>
+<h3>Book a service</h3>
+<form id="bookingForm">
+<div class="hb-grid">
+<div><label for="bkName">Your name</label><input id="bkName" name="name" type="text" autocomplete="name" required placeholder="Your name"></div>
+<div><label for="bkEmail">Your email</label><input id="bkEmail" name="email" type="email" autocomplete="email" required placeholder="you@example.com"></div>
+<div><label for="bkService">Service</label><select id="bkService" name="service" required><option>WordPress Development</option>
+<option>Shopify Development & Fixes</option>
+<option>WooCommerce Store Setup & Fixes</option>
+<option>Malware Removal</option>
+<option>Japanese SEO Spam Removal</option>
+<option>Google Blacklist Recovery</option>
+<option>WordPress Errors & Elementor Fixes</option>
+<option>Speed & Core Web Vitals Optimisation</option>
+<option>Security Hardening & Maintenance</option>
+<option>Website Security Audit</option>
+<option>Linux VPS Setup & Security</option>
+<option>Custom PHP Web Applications</option>
+<option>AI Chatbots</option>
+<option>AI Automation & n8n Workflows</option>
+<option>AI Lead Generation</option>
+<option>AI Customer Support Automation</option>
+<option>Authorised Bug Bounty Testing</option></select></div>
+<div><label for="bkDate">Preferred date</label><input id="bkDate" name="date" type="date"></div>
+<div class="hb-full"><label for="bkMessage">Message</label><textarea id="bkMessage" name="message" required placeholder="Your website link and what you need help with"></textarea></div>
+</div>
+<button type="submit">Send booking request</button>
+<p class="hb-note">This opens your email app addressed to <b>support@jackpilot.co</b>. I usually respond <b>within 24 hours</b>.</p>
+</form>
+</div></div>
+</section>
+<script>
+document.getElementById('bookingForm').addEventListener('submit',function(e){e.preventDefault();
+var name=document.getElementById('bkName').value.trim();
+var email=document.getElementById('bkEmail').value.trim();
+var service=document.getElementById('bkService').value;
+var date=document.getElementById('bkDate').value||'Flexible';
+var message=document.getElementById('bkMessage').value.trim();
+var subject='Booking request: '+service+' — '+name;
+var body='Name: '+name+'\nEmail: '+email+'\nService: '+service+'\nPreferred date: '+date+'\n\nMessage:\n'+message;
+window.location.href='mailto:support@jackpilot.co?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
+});
+</script>
+
+<footer><div class="wrap foot"><span>© <span id="yr"></span> Mehedy Hasan · Founder, SkyTeam CyberSecurity · Rangpur, Bangladesh</span><span>Authorised testing only. Demo work is labelled Demo / Sample Work.</span></div></footer>
+
+<script>document.getElementById('yr').textContent=new Date().getFullYear();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));</script></body></html>
